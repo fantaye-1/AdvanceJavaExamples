@@ -34,28 +34,7 @@ public class FilesExample {
 		}else {
 			System.out.println("directory is not created");
 		}
-		//....
-		
-		
-		//File withDir = new File("resources/dir1/newFile.txt");
-		
-		//bufferReader and writer.
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
+		// Writing to a file in a new directory: see WriteFile.
 	}
 
 }
