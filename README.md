@@ -4,13 +4,14 @@ Small Java file-I/O exercises (from the Cognixia JUMP advanced Java module).
 
 | Class | What it shows |
 |---|---|
-| `FilesExample` | `java.io.File`: check if a file exists, create it, print its path/name/last-modified time, create a directory |
+| `FilesExample` | `java.io.File`: check if a file exists, create it, print its path/name/last-modified time, create a directory (defaults: `resources/temp.txt`, `resources/temp`) |
 | `ReadFile` | Read a text file line by line with `BufferedReader` (default: `resources/tea.txt`) |
 | `ReadChar` | Read a file one character at a time, stopping at the first `K` (default: `resources/temp.txt`) |
 | `WriteFile` | Write or append lines with `BufferedWriter`, creating missing folders first (default: `resources/dir1/newFile.txt`) |
 
-All three use try-with-resources so files are always closed, and accept an
-optional file path as the first argument.
+The readers and writer use try-with-resources so files are always closed. Every
+example accepts an optional file path as the first argument (`FilesExample` also
+takes a directory path as the second).
 
 ## Requirements
 
@@ -23,7 +24,7 @@ optional file path as the first argument.
 mvn verify
 ```
 
-Tests (JUnit 5) live in `test/` and cover `ReadFile.readLines`, `ReadChar.readUntil` and `WriteFile`.
+Tests (JUnit 5) live in `test/` and cover `ReadFile.readLines`, `ReadChar.readUntil`, `WriteFile` and `FilesExample`.
 GitHub Actions runs the same build on every push and pull request.
 
 ## Run an example
